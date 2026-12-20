@@ -150,7 +150,7 @@ body {
 .container_H5ozaj /* channel list inner */ {
     padding-bottom: 0;
 }
-.clickable_f37cb1,
+.clickable_XH4OpX,
     .container_H5ozaj /* channel list inner */,
     .header_XH4OpX /* server name */ {
     background: none;
@@ -499,7 +499,7 @@ body {
 }
 
 /* improve server selected marker */
-.pill_e5445c.wrapper__o8_Xq {
+.pill_IaPwK5.wrapper__o8_Xq {
     width: calc((var(--custom-guild-list-padding) - 4px) / 2 + 4px);
 }
 .item__o8_Xq {
@@ -1329,7 +1329,7 @@ body {
         background-color: var(--bg-2);
     }
 
-    .expandedFolderIconWrapper__48112 > svg[style="color: rgb(88, 101, 242);"] /* folder icon */ {
+    .expandedFolderIconWrapper_RTMSuZ > svg[style="color: rgb(88, 101, 242);"] /* folder icon */ {
         color: var(--accent-2) !important;
     }
     .colorPickerSwatch_BorJ2C[style="background-color: rgb(88, 101, 242);"] /* folder color picker swatch */,
@@ -1416,13 +1416,13 @@ body {
     }
 
     .categoryText_d2GpC2 /* gif chooser category names */,
-        .bannerColor_fb7f94 /* profile banner button */,
+        .bannerColor_C4gRrZ /* profile banner button */,
         .backButton_qOjco6 /* stream preview back button */,
         .viewersIcon_Xa_Vtp /* stream preview viewers icon */,
         .bottomControls_qOjco6 /* stream preview viewer number */,
         .pictureInPictureVideo_qOjco6 .controlIcon_K9Xq13 /* stream preview control icon */,
         .bannerVisible_XH4OpX .name_XH4OpX /* server name over banner image */,
-        .dropdownButtonBannerVisible__2637a /* server name over banner dropdown button */,
+        .dropdownButtonBannerVisible_H5ozaj /* server name over banner dropdown button */,
         .mediaMosaicAltText_j9Vvzj /* image alt text label */,
         .bannerButton_C4gRrZ /* profile banner corner buttons */,
         .embed_v5eeZH /* embed primary text */ {
@@ -1456,7 +1456,7 @@ body {
     .iconBadge_rwEpIL.base_lMvXrQ /* server vc badge */,
     #app-mount .akaBadge__488b1 /* aka badge */,
     #app-mount .message_aTnRjo /* you have unsaved settings message */,
-    .friendRequestsButton__523aa .base_lMvXrQ /* inbox friend request number */,
+    .friendRequestsButton_QwUPp6 .base_lMvXrQ /* inbox friend request number */,
     .tooltipBlack__382e7 /* server boost tooltip */,
     .colorable_K9Xq13.primaryDark_K9Xq13, .colorable_K9Xq13.primaryDark_K9Xq13 .centerIcon_K9Xq13 /* vc buttons */,
     .item_xyJHva.active_xyJHva /* settings items active */,
@@ -1471,14 +1471,14 @@ body {
     .grabber_p3RiOL /* vc volume slider grabber */ {
         background-color: var(--text-3);
     }
-    .textBadge__463b7 /* new text badge (right click on person in vc) */ {
+    .textBadge_lMvXrQ /* new text badge (right click on person in vc) */ {
         color: var(--text-0);
     }
-    .textBadge__463b7[style='background-color: var(--primary-500);'] /* vc stream quality badge */ {
+    .textBadge_lMvXrQ[style='background-color: var(--primary-500);'] /* vc stream quality badge */ {
         background-color: var(--bg-2) !important;
         --white-500: var(--text-3);
     }
-    .akaPopoverBadge_f75fb0 /* dm vc user hover AKA badge */,
+    .akaPopoverBadge_z_gUBg /* dm vc user hover AKA badge */,
     .qualityIndicatorFullQuality__be5Bx {
         color: var(--text-3);
     }
@@ -1543,7 +1543,7 @@ body {
         --control-secondary-background-hover: var(--accent-4);
     }
 
-    .updateIconForeground__49676 /* update button */ {
+    .updateIconForeground_bWCaDq /* update button */ {
         fill: var(--green-1);
     }
 
@@ -1584,7 +1584,8 @@ body {
         border-color: var(--bg-2);
     }
 
-    .flash_EajVQV[data-flash='true'] /* reply message flash */ {
+    .flashOverlay_EajVQV /* reply root only */ {
+        border: 0;
         background: var(--reply);
     }
 
@@ -1648,10 +1649,7 @@ body {
         background: var(--bg-3);
     }
 
-    div::selection,
-    span::selection,
-    code::selection,
-    a::selection,
+    :root::selection,
     .highlight {
         background: var(--accent-3);
         color: var(--text-0);
@@ -1684,7 +1682,7 @@ body {
         }
 
         /* Clicked state */
-        &:has(> svg:not([style='left: 1px;'])):has(rect:not([height='16'])) {
+        &:not([style*='background-color: rgba(0, 0, 0,']):has(> .thumb_9AraPt > rect:not([height='16'])) {
             background-color: var(--accent-5) !important;
         }
 
@@ -1967,7 +1965,7 @@ body {
     .searchFloating_B1ffsk {
         right: calc(var(--top-bar-right-margin) + var(--space-sm));
     }
-    .balanceWidgetMenu__80679 {
+    .balanceWidgetMenu_ViLURN {
         margin-right: var(--top-bar-right-margin);
     }
     .inviteToolbar_zrUwGA {
@@ -2139,7 +2137,7 @@ body {
         --panel-backdrop-filter: blur(var(--blur-amount));
     }
 
-    .popoverReactionHoverBar_f84418 /* message hover quick action bar */,
+    .popoverReactionHoverBar_DpHsW6 /* message hover quick action bar */,
         .tooltip_3_v8qp /* tooltips */ {
         background: var(--bg-floating);
     }
@@ -3419,7 +3417,7 @@ div.img_KMMKWC,
 }
 }
 
-.cardTitle_c19a92,
+.cardTitle_k5CETD,
 .cardTitle_nkh6Dx,
 [data-text-variant="heading-xxl/extrabold"][style*="--text-overlay-light"] {
     --text-overlay-light: #ffffff;
@@ -3738,7 +3736,7 @@ body,
 [id^="message-timestamp-"],
 time[id^="message-timestamp"],
 .numberBadge_lMvXrQ,
-.textBadge__463b7,
+.textBadge_lMvXrQ,
 [class*="markup_"] code,
 .hljs {
     font-family: var(--ryo-mono) !important;
@@ -5493,7 +5491,7 @@ div.layer_C_WHpX > div > div > div.button_zpnerZ > .buttonInner_zpnerZ {
         --control-primary-background-disabled: var(--text-1);
         --control-primary-text-disabled: color-mix(in srgb, var(--text-0) 70%, var(--text-1));
     }
-    #app-mount .cardTitle_c19a92,
+    #app-mount .cardTitle_k5CETD,
     #app-mount .cardTitle_nkh6Dx,
     #app-mount [data-text-variant="heading-xxl/extrabold"][style*="--text-overlay-light"] {
         --text-overlay-light: var(--text-2);
