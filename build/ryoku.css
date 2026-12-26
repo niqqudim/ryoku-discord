@@ -615,6 +615,7 @@ body {
 
 body {
     --list-item-transition: 0.2s ease; /* transition for list items */
+    --list-item-delay: 60ms; /* how long before it slides */
     --dms-icon-svg-transition: 0.4s ease; /* transition for the dms icon */
 }
 
@@ -665,6 +666,13 @@ body {
     }
     .container_J1Adu_:hover > .childContainer_J1Adu_ {
         translate: calc(18px - 8px) 0; 
+    }
+    .wrapper_TNyK-N:hover :is(.link_TNyK-N, .unread_TNyK-N),
+    .channel_zln_tS:hover > .interactive_zln_tS,
+    .channel_zln_tS:hover .link_zln_tS > :not(.layout_TBNqol),
+    .channel_zln_tS:hover > .interactive_zln_tS > .iconsContainer_zln_tS,
+    .container_J1Adu_:hover > .childContainer_J1Adu_ {
+        transition-delay: var(--list-item-delay);
     }
     /* list hover channel dot */
     .unread_TNyK-N {
@@ -2808,6 +2816,10 @@ body {
     initial-value: fixed;
 }
 @container body style(--chat-plus-grid: on) and style(--chat-plus-lock: fixed) {
+    .chatContent_z_gUBg,
+    .messagesWrapper_8AE1Qq {
+        transition: none;
+    }
     .messagesWrapper_8AE1Qq {
         background-image:
             linear-gradient(var(--background-base-lower), var(--background-base-lower)),
@@ -3375,18 +3387,18 @@ div.img_KMMKWC,
         font-weight: 500;
         color: var(--text-1);
     }
-    & > div:is(:nth-child(1), :nth-child(3), :nth-child(4)) .messageContent_2i8Bfm > span {
+    div:is(.demo_jMz1Ee .messages_jMz1Ee > *):is(:nth-child(1), :nth-child(3), :nth-child(4)) .messageContent_2i8Bfm > span {
         display: none !important;
     }
     & > div .messageContent_2i8Bfm::after {
         color: var(--accent-1);
     }
-    & > div:nth-child(1) .messageContent_2i8Bfm::before { content: "ryoku is a linux distro by Neur0map - "; }
-    & > div:nth-child(1) .messageContent_2i8Bfm::after { content: "https://ryoku.dev"; }
-    & > div:nth-child(3) .messageContent_2i8Bfm::before { content: "theme created by "; }
-    & > div:nth-child(3) .messageContent_2i8Bfm::after { content: "Ron"; }
-    & > div:nth-child(4) .messageContent_2i8Bfm::before { content: "user id: "; }
-    & > div:nth-child(4) .messageContent_2i8Bfm::after { content: "681210857337913387"; }
+    div:is(.demo_jMz1Ee .messages_jMz1Ee > *):nth-child(1) .messageContent_2i8Bfm::before { content: "ryoku is a linux distro by Neur0map - "; }
+    div:is(.demo_jMz1Ee .messages_jMz1Ee > *):nth-child(1) .messageContent_2i8Bfm::after { content: "https://ryoku.dev"; }
+    div:is(.demo_jMz1Ee .messages_jMz1Ee > *):nth-child(3) .messageContent_2i8Bfm::before { content: "theme created by "; }
+    div:is(.demo_jMz1Ee .messages_jMz1Ee > *):nth-child(3) .messageContent_2i8Bfm::after { content: "Ron"; }
+    div:is(.demo_jMz1Ee .messages_jMz1Ee > *):nth-child(4) .messageContent_2i8Bfm::before { content: "user id: "; }
+    div:is(.demo_jMz1Ee .messages_jMz1Ee > *):nth-child(4) .messageContent_2i8Bfm::after { content: "681210857337913387"; }
 }
 
 /* app icon */
@@ -3478,15 +3490,15 @@ div.img_KMMKWC,
     & > li .messageContent_2i8Bfm::after {
         color: var(--accent-1);
     }
-    & > li:nth-child(1) .messageContent_2i8Bfm::before { content: "theme made by Ron - "; }
-    & > li:nth-child(1) .messageContent_2i8Bfm::after { content: "681210857337913387"; }
-    & > li:nth-child(2) .messageContent_2i8Bfm::before { content: "join the discord: "; }
-    & > li:nth-child(2) .messageContent_2i8Bfm::after { content: "https://discord.gg/Sf7sGwy4kG"; }
+    li:is(.messages_TpS9Es > *):nth-child(1) .messageContent_2i8Bfm::before { content: "theme made by Ron - "; }
+    li:is(.messages_TpS9Es > *):nth-child(1) .messageContent_2i8Bfm::after { content: "681210857337913387"; }
+    li:is(.messages_TpS9Es > *):nth-child(2) .messageContent_2i8Bfm::before { content: "join the discord: "; }
+    li:is(.messages_TpS9Es > *):nth-child(2) .messageContent_2i8Bfm::after { content: "https://discord.gg/Sf7sGwy4kG"; }
     /* heart reaction */
-    & > li:nth-child(1) .reactions_MmKct8 > div:nth-child(n+3) {
+    li:is(.messages_TpS9Es > *):nth-child(1) .reactions_MmKct8 > div:nth-child(n+3) {
         display: none;
     }
-    & > li:nth-child(1) .reactions_MmKct8 .emoji {
+    li:is(.messages_TpS9Es > *):nth-child(1) .reactions_MmKct8 .emoji {
         content: var(--ryo-blank);
         background-color: var(--art-seal);
         mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 36 36%22%3E%3Cpath fill=%22%23000%22 d=%22M18 33 C9 26 2 20 2 12.5 C2 7.6 5.8 4 10.4 4 C13.6 4 16.4 5.8 18 8.6 C19.6 5.8 22.4 4 25.6 4 C30.2 4 34 7.6 34 12.5 C34 20 27 26 18 33 Z%22/%3E%3C/svg%3E") center / contain no-repeat;
@@ -3737,7 +3749,7 @@ body,
 time[id^="message-timestamp"],
 .numberBadge_lMvXrQ,
 .textBadge_lMvXrQ,
-[class*="markup_"] code,
+code,
 .hljs {
     font-family: var(--ryo-mono) !important;
     font-variant-numeric: tabular-nums;
@@ -4686,9 +4698,12 @@ div.layer_C_WHpX > div > div > div.button_zpnerZ > .buttonInner_zpnerZ {
 
 /* ghosts */
 @container body style(--chat-ghost: on) {
-    .container_w6h4R2 > :not(.emptyChannelIcon_w6h4R2) + h3.header_w6h4R2,
+    .container_w6h4R2 > h3.header_w6h4R2:not(:first-child),
     .titleName_rh88Fa > p:last-child {
         word-spacing: 100vw;
+    }
+    .container_w6h4R2 > .emptyChannelIcon_w6h4R2 + h3.header_w6h4R2 {
+        word-spacing: normal;
     }
     .container_rh88Fa,
     .container_rh88Fa .inner_rh88Fa,
